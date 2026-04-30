@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML SEMANTIK</title>
+    <style>
+        body {
+            background-color: antiquewhite;
+            height: 100dvh;
+            width: 100dvw;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: aqua;
+            flex: 2;
+        }
+
+        nav {
+            background-color: azure;
+            flex: 1;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 10px;
+            
+        }
+
+        main {
+            background-color: burlywood;
+            flex: 7;
+            display: flex;
+            flex-direction: row;
+        }
+
+        footer {
+            background-color: cadetblue;
+            flex: 2;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        a {
+            text-decoration: none;
+            background-color: bisque;
+            color: black;
+            padding: 5px 10px 5px 10px;
+            border-radius: 5px;
+        }
+
+        main > section {
+            flex: 3;
+            background-color: beige;
+            
+        }
+
+        aside {
+            flex: 1;
+            background-color: burlywood;
+        }
+
+        img {
+            
+        }
+
+        footer > section {
+            background-color: transparent;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Website Saya</h2>
+        <p>Belajar HTML SEMANTIK</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Artikel</a>
+        <a href="#">Kontak</a>
+    </nav>
+    <main>
+        <section>ini section</section>
+        <aside>ini sidebar</aside>
+    </main>
+    <footer>
+        <section>
+            <img src="img/wa.png" alt="whatsapp" width="50dvw" height="auto">
+            <p>08123456789</p>
+        </section>
+        <section>
+            <img src="img/ig.png" alt="instagram" width="50dvw" height="auto">
+            <p>BELAJAR HTML SEMANTIK</p>
+        </section>
+        <section>
+            <img src="img/tiktok.png" alt="tiktok" width="50dvw" height="auto">
+            <p>BELAJAR HTML SEMANTIK</p>
+        </section>
+        <section>
+            <img src="img/qrcode.png" alt="qr code" width="50dvw" height="auto">
+            <p>BELAJAR HTML SEMANTIK</p>
+        </section>
+    </footer>
+</body>
+</html>
